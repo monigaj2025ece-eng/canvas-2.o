@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>MovieVerse – Reviews</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-900 text-white font-sans">
+  <div class="container mx-auto p-6">
+    <h1 class="text-3xl font-bold text-yellow-400 mb-6">📝 Movie Reviews</h1>
+
+    <div class="bg-gray-800 p-6 rounded-lg shadow-lg mb-4">
+      <h2 class="text-xl font-semibold mb-2">Inception</h2>
+      <p class="mb-2">🌟🌟🌟🌟🌟</p>
+      <p>"Absolutely brilliant! Keeps you thinking till the end."</p>
+    </div>
+
+    <div class="bg-gray-800 p-6 rounded-lg shadow-lg">
+      <h2 class="text-xl font-semibold mb-2">Your Review</h2>
+      <textarea rows="4" class="w-full text-black p-2 rounded mb-2" placeholder="Write your review here..."></textarea>
+      <button onclick="submitReview()" class="bg-yellow-500 hover:bg-yellow-600 text-black font-bold px-4 py-2 rounded">Submit</button>
+    </div>
+  </div>
+
+  <script>
+    function submitReview() {
+      const reviewText = document.querySelector("textarea").value;
+      if (reviewText.trim() === "") {
+        alert("Please write a review before submitting.");
+      } else {
+        alert("Thank you for your review:\n\n" + reviewText);
+        document.querySelector("textarea").value = ""; // Clear the box
+      }
+    }
+  </script>
+</body>
+</html>

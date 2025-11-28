@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>MovieVerse – Rate Movies</title>
+  <script src="script.js" defer></script>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-900 text-white font-sans">
+  <div class="container mx-auto p-6">
+    <h1 class="text-3xl font-bold text-yellow-400 mb-6">🎬 Rate a Movie</h1>
+
+    <div class="bg-gray-800 p-6 rounded-lg shadow-lg">
+      <h2 class="text-2xl font-semibold mb-2">Inception</h2>
+      <video controls class="w-full mb-4 rounded">
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+      <p class="mb-4">A mind-bending thriller by Christopher Nolan.</p>
+
+      <div class="flex items-center space-x-4 mb-4">
+        <label for="rating" class="text-lg">Your Rating (1–5):</label>
+        <input type="number" id="rating" min="1" max="5" class="w-16 text-black px-2 py-1 rounded" />
+        <button onclick="submitRating()" class="bg-yellow-500 hover:bg-yellow-600 text-black font-bold px-4 py-2 rounded">Submit</button>
+      </div>
+
+      <p class="text-lg">⭐ Average Rating: <span id="avgRating">N/A</span></p>
+    </div>
+<script src="script.js"></script>
+  </div>
+</body>
+</html>
